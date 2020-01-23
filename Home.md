@@ -1,0 +1,1 @@
+**For the full documentation please check this [link](https://infinum.github.io/eightshift-libs).**
